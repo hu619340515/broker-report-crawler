@@ -1,0 +1,16 @@
+{
+  "name": "broker-report-crawler",
+  "version": "1.0.0",
+  "description": "自动爬取东方财富券商晨报并生成汇总分析报告",
+  "author": "OpenClaw",
+  "license": "MIT",
+  "requirements": {
+    "python": ">=3.7",
+    "tools": ["curl"]
+  },
+  "entry": "scripts/fetch_broker_report.py",
+  "output": {
+    "report": "memory/broker_report_YYYYMMDD.md",
+    "data": "memory/broker_report_YYYYMMDD.json"
+  }
+}
